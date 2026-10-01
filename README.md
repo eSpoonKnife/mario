@@ -1,4 +1,4 @@
-# constitution
+# japanese
 osu! Playerは、リズムゲーム「osu!」の譜面に使用されている楽曲を一覧表示して、再生できるソフトウェアです。
 
 ## 動作環境
